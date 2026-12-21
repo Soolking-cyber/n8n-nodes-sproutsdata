@@ -1,0 +1,10 @@
+{
+	"node": "n8n-nodes-sproutsdata.sproutsData",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Sales", "Marketing & Content", "Data & Storage"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://dashboard.sproutsdata.ai/docs/authentication" }],
+		"primaryDocumentation": [{ "url": "https://github.com/Soolking-cyber/n8n-nodes-sproutsdata" }]
+	}
+}
