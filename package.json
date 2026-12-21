@@ -1,0 +1,60 @@
+{
+	"name": "n8n-nodes-sproutsdata",
+	"version": "0.1.0",
+	"description": "n8n community node for SproutsData: search companies, people and business documents, find similar companies and look up full records, with a spending limit per item",
+	"license": "MIT",
+	"homepage": "https://github.com/Soolking-cyber/n8n-nodes-sproutsdata",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"sproutsdata",
+		"b2b-data",
+		"company-data",
+		"lead-generation"
+	],
+	"author": {
+		"name": "Eno Vietnam",
+		"email": "support@eno.vn",
+		"url": "https://eno.vn"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Soolking-cyber/n8n-nodes-sproutsdata.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "bun test",
+		"check:api": "bun scripts/check-api.ts",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/SproutsDataApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/SproutsData/SproutsData.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.6.5",
+		"@types/bun": "1.4.2",
+		"ajv": "8",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "21.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

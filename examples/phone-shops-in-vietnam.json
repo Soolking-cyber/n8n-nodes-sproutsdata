@@ -1,0 +1,37 @@
+{
+	"name": "SproutsData: phone shops in Vietnam",
+	"nodes": [
+		{
+			"parameters": {},
+			"id": "start",
+			"name": "Start",
+			"type": "n8n-nodes-base.manualTrigger",
+			"typeVersion": 1,
+			"position": [0, 0]
+		},
+		{
+			"parameters": {
+				"resource": "company",
+				"operation": "search",
+				"query": "shops that sell new and used mobile phones",
+				"returnAll": false,
+				"limit": 20,
+				"filters": { "country": "Vietnam" },
+				"options": {
+					"fields": "account_name, domain, city, employee_count",
+					"includeRequest": true,
+					"maxCostUsd": 0.05
+				}
+			},
+			"id": "search",
+			"name": "SproutsData",
+			"type": "n8n-nodes-sproutsdata.sproutsData",
+			"typeVersion": 1,
+			"position": [220, 0]
+		}
+	],
+	"connections": {
+		"Start": { "main": [[{ "node": "SproutsData", "type": "main", "index": 0 }]] }
+	},
+	"settings": {}
+}
