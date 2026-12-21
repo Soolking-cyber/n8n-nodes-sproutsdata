@@ -31,7 +31,18 @@ Every row of a search is charged, so the node is careful with your balance:
 
 ## Install
 
-You need a self-hosted n8n. The package is not on npm yet, so build it and point n8n at the folder:
+You need a self-hosted n8n. As its owner or an admin, open **Settings → Community Nodes → Install**, enter `n8n-nodes-sproutsdata`, tick that you understand the risks and install. Or install it by hand, then restart n8n:
+
+```bash
+mkdir -p ~/.n8n/nodes && cd ~/.n8n/nodes
+npm install n8n-nodes-sproutsdata
+```
+
+In Docker, run those inside the container, where the folder is `/home/node/.n8n/nodes`.
+
+The package is published from this repository by GitHub Actions, with npm provenance.
+
+To run it from source instead, build it and point n8n at the folder:
 
 ```bash
 git clone https://github.com/Soolking-cyber/n8n-nodes-sproutsdata
