@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-sproutsdata",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n community node for SproutsData: search companies, people and business documents, find similar companies and look up full records, with a spending limit per item",
 	"license": "MIT",
 	"homepage": "https://github.com/Soolking-cyber/n8n-nodes-sproutsdata",
